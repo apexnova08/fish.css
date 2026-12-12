@@ -10,10 +10,15 @@
 :root {
     --bg: #06141f;
     --bg-2: #071c29;
+    --bg-3: #0e2a3d;
+    --surface: #0a1f2d;
+    --surface-2: #0b2233;
+    --surface-3: #0b2a3a;
     --panel: #0b2233;
     --panel-2: #0f2e44;
 
     --text: #d7f3ff;
+    --text-2: #7fffd4;
     --muted: #7aa9bf;
 
     --primary: #2dd4bf;
@@ -21,6 +26,7 @@
     --primary-light: #00ffe1;
 
     --border: #16384d;
+    --border-2: #14465f;
     --shadow: rgba(0, 255, 220, 0.08);
 
     --radius: 10px;
@@ -156,16 +162,16 @@ figcaption {
 ========================= */
 
 code {
-    background: #0b2a3a;
-    color: #7fffd4;
+    background: var(--surface-3);
+    color: var(--text-2);
     padding: 2px 6px;
     border-radius: 6px;
-    border: 1px solid #14465f;
+    border: 1px solid var(--border-2);
     font-family: ui-monospace, monospace;
 }
 
 pre {
-    background: #0b2233;
+    background: var(--surface-2);
     border: 1px solid var(--border);
     padding: var(--space-4);
     border-radius: var(--radius);
@@ -194,7 +200,7 @@ th, td {
 
 th {
     color: var(--primary);
-    background: #0e2a3d;
+    background: var(--bg-3);
     cursor: pointer;
 }
 th::after { color: var(--text); font-size: 12px; }
@@ -213,7 +219,7 @@ select {
     margin: var(--space-2) 0 var(--space-3);
     border-radius: var(--radius);
     border: 1px solid var(--border);
-    background: #0a1f2d;
+    background: var(--surface);;
     color: var(--text);
     font: inherit;
     transition: 0.2s ease;
