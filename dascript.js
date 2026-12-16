@@ -13,8 +13,8 @@ function lazycssSortTable(table, n)
 
     rows.sort((a, b) =>
     {
-        const x = a.cells[n].textContent;
-        const y = b.cells[n].textContent;
+        const x = a.cells[n].dataset.sort ?? a.cells[n].textContent;
+        const y = b.cells[n].dataset.sort ?? b.cells[n].textContent;
 
         const nx = x.replace(/,/g, "");
         const ny = y.replace(/,/g, "");
